@@ -1,5 +1,3 @@
-# Globals
-
 <details><summary> 
 
 ## AlgorithmUtils</summary>
