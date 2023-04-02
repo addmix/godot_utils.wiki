@@ -1,6 +1,6 @@
 # Index
 
-* [Globals](../globals)
-* [Nodes](../nodes)
-* [Resources](../resources)
-* [Singletons](../singletons)
+* [Globals](./globals)
+* [Nodes](./nodes)
+* [Resources](./resources)
+* [Singletons](./singletons)
